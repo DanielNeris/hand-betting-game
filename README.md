@@ -57,6 +57,8 @@ npm run lint
 
 ## Architecture
 
+![Architecture diagram](docs/design-system.svg)
+
 The layers are split so logic, state, and UI stay out of each other's way:
 
 ```
@@ -115,7 +117,7 @@ the board.
 ## Testing
 
 Roughly 80% unit, 15% functional, 5% integration, weighted toward the engine since that's where the logic
-is. Full breakdown in [TESTING.md](./TESTING.md). Run with `npm test`.
+is. Full breakdown in [docs/TESTING.md](./docs/TESTING.md). Run with `npm test`.
 
 ## AI usage
 
@@ -128,5 +130,9 @@ The brief left a few things open, so I picked: hand size of 3, a tie counts as a
 tracked per tile type, and a streak-multiplier for scoring. They all live in `src/lib/game/constants.ts`
 or the engine, so they're easy to change.
 
-More docs: [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md), [IMPROVEMENTS.md](./IMPROVEMENTS.md),
-[TESTING.md](./TESTING.md).
+## Docs
+
+- [docs/DESIGN_SYSTEM.md](./docs/DESIGN_SYSTEM.md) - colors, type, components, motion, accessibility
+- [docs/IMPROVEMENTS.md](./docs/IMPROVEMENTS.md) - architecture notes and what I'd add next
+- [docs/TESTING.md](./docs/TESTING.md) - test layout and strategy
+- [docs/design-system.svg](./docs/design-system.svg) - architecture diagram (shown above)
